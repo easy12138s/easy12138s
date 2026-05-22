@@ -18,7 +18,7 @@
 
 ## 📊 GitHub 统计
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Easy&show_icons=true&theme=radical&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=easy12138s&show_icons=true&theme=radical&count_private=true)
 
 ---
 
