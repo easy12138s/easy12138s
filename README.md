@@ -16,26 +16,9 @@
 
 ---
 
-## 📂 精选项目
-
-| 项目 | 描述 | 状态 |
-|------|------|------|
-| 项目1 | 项目描述 | ✅ 已完成 |
-| 项目2 | 项目描述 | 🔄 开发中 |
-
----
-
 ## 📊 GitHub 统计
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Easy&show_icons=true&theme=radical&count_private=true)
-
----
-
-## 📫 联系我
-
-- 🌐 [个人博客](https://your-blog-url.com)
-- 📧 邮箱：your.email@example.com
-- 💬 微信/其他社交平台链接
 
 ---
 
