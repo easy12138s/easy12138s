@@ -2,7 +2,6 @@
 
 # 嗨，我是 Easy 👋
 
-![Coding Rabbit](images/编程兔子.png)
 
 🚀 让 Agent 真正落地，从能用到好用
 
@@ -16,10 +15,3 @@
 
 ---
 
-## 📊 GitHub 统计
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=easy12138s&show_icons=true&theme=radical&count_private=true)
-
----
-
-*感谢访问我的 GitHub 主页！*
