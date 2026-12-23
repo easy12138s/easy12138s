@@ -1,12 +1,13 @@
 ![Header](images/科技风主页图片.png)
 
-# 嗨，我是 Easy 👋
+# 嗨，我是 easy 👋
 
 
-🚀 让 Agent 真正落地，从能用到好用
 
 > **Build less theory. Ship more products**
+
 > **少一点架构上的无限可能，多一点真实世界中的有效验证。**
+
 ---
 
 ## 🌟 关于我
