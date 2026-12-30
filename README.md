@@ -4,6 +4,8 @@
 
 专注于 AI 应用与系统架构，探索如何让 AI Agent 理解复杂项目、持续积累知识，并在团队中共享上下文。
 
+🌐 个人主页：[easy12138s.github.io](https://easy12138s.github.io)
+
 ## 🚀 精选项目
 
 - 🧠 **[ReqRadar](https://github.com/easy12138s/ReqRadar)** — 项目认知与变更影响分析，让 AI Agent 在修改代码前先理解项目 `v2.0.0-alpha`
@@ -22,4 +24,5 @@ AI Agent · Context Engineering · Knowledge Graph · Backend Engineering
 
 ## 📫 联系
 
-- GitHub: [@easy12138s](https://github.com/easy12138s)
+- 🌐 个人主页：[easy12138s.github.io](https://easy12138s.github.io)
+- GitHub：[@easy12138s](https://github.com/easy12138s)
