@@ -22,7 +22,3 @@
 
 AI Agent · Context Engineering · Knowledge Graph · Backend Engineering
 
-## 📫 联系
-
-- 🌐 个人主页：[easy12138s.github.io](https://easy12138s.github.io)
-- GitHub：[@easy12138s](https://github.com/easy12138s)
